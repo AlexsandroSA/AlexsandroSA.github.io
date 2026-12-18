@@ -3,41 +3,27 @@ email: alexsando.s.alves@gmail.com
 description: Tech Lead | Staff Front-End Engineer
 
 baseurl: ""
-# url: "https://alexsandro-sa.com.br" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://alexsandro-sa.com.br"
 
-# ============================================
-# 🌐 Language / i18n Settings
-# ============================================
-# Default language (used when page.lang is not set)
 lang: "pt-BR"
+locale: "pt_BR"
+timezone: "America/Sao_Paulo"
 
-# Available languages
-languages:
-  - code: "pt-BR"
-    name: "Português"
-    flag: "🇧🇷"
-    default: true
-  - code: "en"
-    name: "English"
-    flag: "🇺🇸"
-  - code: "es"
-    name: "Español"
-    flag: "🇪🇸"
-
-# theme: luma-jekyll
-remote_theme: AlexsandroSA/luma-jekyll
+theme: luma-jekyll
 
 # Social networks accounts
 github_username: AlexsandroSA
 twitter_username: alexsandro_sa
-codewars_username: AlexsandroSA
 
-# Comments settings
-disqus:
-  shortname: alexsandrosilvaalves
+# Comments (https://giscus.app): fill repo_id and category_id to enable
+giscus:
+  repo: "AlexsandroSA/AlexsandroSA.github.io"
+  repo_id: ""
+  category: "Comments"
+  category_id: ""
 
-# Analytics settings
-google_analytics: UA-56706328-1
+# Analytics (GA4 measurement ID, e.g. "G-XXXXXXXXXX"); empty disables it
+google_analytics: ""
 
 # Build settings
 markdown: kramdown
@@ -52,9 +38,10 @@ social:
     - https://www.linkedin.com/in/alexsandrosa
     - https://github.com/AlexsandroSA
 author:
+  name: Alexsandro Silva Alves
   twitter: alexsandro_sa
-facebook:
-  app_id: 1826465727382348
+twitter:
+  username: alexsandro_sa
 
 # Plugins
 plugins:
@@ -68,13 +55,23 @@ compress_html:
   comments: all
   endings: []
 
-future: true
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      comments: true
+  - scope:
+      path: "google8cb0f2446b9d84cb.html"
+    values:
+      sitemap: false
 
 exclude:
   - Gemfile
   - Gemfile.lock
+  - README.md
+  - LICENSE.txt
   - node_modules
-  - vendor/bundle/
-  - vendor/cache/
-  - vendor/gems/
-  - vendor/ruby/
+  - vendor/
+  - .bundle/

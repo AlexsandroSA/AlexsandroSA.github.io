@@ -4,7 +4,7 @@
 
 **Tech Lead | Staff Front-End Engineer**
 
-[![Live Site](https://img.shields.io/badge/🌐_Live_Site-alexsandrosilvaalves.github.io-0366d6?style=for-the-badge)](https://alexsandrosa.github.io/)
+[![Live Site](https://img.shields.io/badge/🌐_Live_Site-alexsandro--sa.com.br-0366d6?style=for-the-badge)](https://alexsandro-sa.com.br/)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE.txt)
 
 Welcome to my personal website and blog! 👋🏽
@@ -24,15 +24,15 @@ This is the source code for my personal site, built with [Jekyll](https://jekyll
 | 📝 **Blog** | Articles about programming, tech trends, and career advice |
 | 🎨 **Custom Theme** | Built with [luma-jekyll](https://github.com/AlexsandroSA/luma-jekyll) |
 | 📱 **Responsive** | Optimized for all screen sizes |
-| 💬 **Comments** | Disqus integration for discussions |
-| 📊 **Analytics** | Google Analytics tracking |
+| 💬 **Comments** | [Giscus](https://giscus.app), backed by GitHub Discussions |
+| 📊 **Analytics** | Google Analytics 4 (production builds only) |
 | 🔍 **SEO** | Optimized with jekyll-seo-tag and sitemap |
 
 ## 📦 Running Locally
 
 ### Prerequisites
 
-- Ruby (2.5+)
+- Ruby 3.0+ (see `.ruby-version`)
 - [Bundler](https://bundler.io/)
 
 ### Installation
@@ -42,7 +42,8 @@ This is the source code for my personal site, built with [Jekyll](https://jekyll
 git clone https://github.com/AlexsandroSA/AlexsandroSA.github.io.git
 cd AlexsandroSA.github.io
 
-# Install dependencies
+# Install dependencies (into ./vendor/bundle, which is git-ignored)
+bundle config set --local path vendor/bundle
 bundle install
 
 # Start the development server
@@ -57,9 +58,24 @@ Open [http://localhost:4000](http://localhost:4000) in your browser.
 bundle exec jekyll serve --livereload
 ```
 
+## 🚀 Deployment
+
+Every push to `main` is built and deployed by GitHub Actions (`.github/workflows/pages.yml`), using the Jekyll version from `Gemfile.lock`. Pull requests are built and link-checked with [HTML-Proofer](https://github.com/gjtorikian/html-proofer), but not deployed.
+
+## ⚙️ Configuration
+
+Set these in `_config.yml`. Leaving a value empty turns the feature off.
+
+| Key | What it is |
+|-----|------------|
+| `google_analytics` | GA4 measurement ID (`G-XXXXXXXXXX`) |
+| `giscus.repo_id`, `giscus.category_id` | Values generated at [giscus.app](https://giscus.app) |
+
 ## 📂 Project Structure
 
 ```
+├── .github/         # CI / deploy workflow
+├── _data/           # UI strings (strings.yml)
 ├── _includes/       # Reusable HTML components
 ├── _layouts/        # Page templates
 ├── _posts/          # Blog posts (Markdown)

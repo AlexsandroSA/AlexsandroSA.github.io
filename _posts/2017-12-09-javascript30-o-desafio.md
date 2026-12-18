@@ -1,9 +1,7 @@
 ---
-layout: post
 title:  "Javascript30: O desafio"
 description: "30 dias, 30 projetos. Sem frameworks, sem libs, sem compiladores e sem boilerplate"
 date:   2017-12-09 13:05:20 -0300
-comments: true
 ---
 
 > É fazendo que se aprende a fazer aquilo que se deve aprender a fazer - Aristóteles
@@ -12,9 +10,9 @@ Já pensou em elevar suas habilidades em JavaScript? Que tal se colocar à prova
 
 Se a sua resposta foi __SIM__, então você precisa conhecer o __JavaScript30__.
 
-![Logo Javascript30](/assets/img/posts/javascript30-the-challenge.jpg)
+![Logo Javascript30](/assets/img/posts/javascript30-the-challenge.webp){: loading="lazy" width="1600" height="600"}
 
-O projeto foi criado por [Wes Bos](http://wesbos.com), desenvolvedor Full Stack e instrutor canadense. A proposta é instigante: criar 30 projetos em 30 dias usando o bom e velho Vanilla JS. 
+O projeto foi criado por [Wes Bos](https://wesbos.com), desenvolvedor Full Stack e instrutor canadense. A proposta é instigante: criar 30 projetos em 30 dias usando o bom e velho Vanilla JS. 
 
 O melhor de tudo? Todos os desafios utilizam ES6 (ECMAScript 2015), o que por si só já é um excelente aprendizado.
 

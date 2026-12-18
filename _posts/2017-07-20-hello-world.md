@@ -1,9 +1,7 @@
 ---
-layout: post
 title:  "Hello World: Bem vindo ao blog!"
 description: "Um espaço para aprender e compartilhar conhecimentos sobre o mundo dev e além"
 date:   2017-07-20 22:41:20 -0300
-comments: true
 ---
 
 > Feliz aquele que transfere o que sabe e aprende o que ensina - Cora Coralina

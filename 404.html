@@ -1,24 +1,20 @@
 ---
-layout: default
+layout: error
+title: Página não encontrada
+permalink: /404.html
+sitemap: false
 ---
+{%- assign t = site.data.strings.error_404 -%}
 
-<style type="text/css" media="screen">
-  .container {
-    margin: 10px auto;
-    max-width: 600px;
-    text-align: center;
-  }
-  h1 {
-    margin: 30px 0;
-    font-size: 4em;
-    line-height: 1;
-    letter-spacing: -1px;
-  }
-</style>
-
-<div class="container">
-  <h1>404</h1>
-
-  <p><strong>Page not found :(</strong></p>
-  <p>The requested page could not be found.</p>
-</div>
+<section class="not-found" aria-labelledby="not-found-title">
+  <p class="not-found__face" aria-hidden="true">:(</p>
+  <h1 id="not-found-title" class="not-found__message">{{ t.message }}</h1>
+  <p class="not-found__progress">{{ t.progress }}</p>
+  <p class="not-found__details">
+    {{ t.description }}<br>
+    {{ t.stop_code }}: <code>PAGE_NOT_FOUND (404)</code>
+  </p>
+  <p class="not-found__action">
+    <a href="{{ '/' | relative_url }}">{{ t.go_home }}</a>
+  </p>
+</section>

@@ -1,9 +1,7 @@
 ---
-layout: post
 title:  "#1: Livros que todo(a) desenvolvedor(a) de software deveria ler"
-description: ""
+description: "Código Limpo, O Poder do Hábito e Pai Rico Pai Pobre: 3 livros que me ajudaram a desenvolver soft skills e hard skills como desenvolvedor de software."
 date:  2020-05-23 21:11:10 -0300
-comments: true
 ---
 
 > O conhecimento é como um jardim: se não for cultivado, não pode ser colhido! - Provérbio africano

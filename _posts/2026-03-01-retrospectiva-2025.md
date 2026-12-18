@@ -1,10 +1,8 @@
 ---
-layout: post
 title: "Retrospectiva 2025"
 description: "A palavra do ano foi constância."
 date: 2026-03-01 19:25:00 -0300
 author: Alexsandro Silva Alves
-comments: true
 ---
 
 > "O mundo dá voltas"

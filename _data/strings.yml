@@ -1,0 +1,31 @@
+# ============================================
+# 🇧🇷 Site strings (pt-BR)
+# ============================================
+
+home:
+  greeting: "Olá, meu nome é"
+  role: "Tech Lead | Front-End Engineer"
+  description: "Bem-vindo ao meu blog! Aqui, compartilho experiências sobre desenvolvimento web, liderança, carreira e a vida além das telas."
+  cta_linkedin: "LinkedIn"
+  cta_github: "GitHub"
+
+blog:
+  recent_posts: "Posts recentes"
+  no_posts: "Nenhum post encontrado."
+
+comments:
+  title: "O que você achou deste conteúdo? Conte nos comentários."
+
+error_404:
+  title: "Página não encontrada"
+  message: "Seu navegador encontrou um problema: a página que você procura não existe ou foi movida."
+  progress: "0% concluído"
+  description: "Você pode pesquisar o erro online, ou simplesmente reiniciar pela página inicial."
+  stop_code: "Código de parada"
+  go_home: "Reiniciar (voltar para o início)"
+
+a11y:
+  new_tab: "(abre em nova aba)"
+
+dates:
+  months_short: ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
