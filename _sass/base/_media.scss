@@ -1,0 +1,72 @@
+@use "../abstracts" as *;
+
+// ============================================
+// 🖼️ IMAGES & MEDIA
+// ============================================
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: $radius-md;
+}
+
+figure {
+  margin: $space-8 0;
+
+  img {
+    width: 100%;
+  }
+
+  figcaption {
+    margin-top: $space-3;
+    font-size: $font-size-sm;
+    color: var(--color-text-muted);
+    text-align: center;
+    font-style: italic;
+  }
+}
+
+// ============================================
+// 📊 TABLES
+// ============================================
+
+table {
+  width: 100%;
+  margin: $space-6 0;
+  border-collapse: collapse;
+  font-size: $font-size-sm;
+}
+
+th, td {
+  padding: $space-3 $space-4;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+th {
+  font-weight: 600;
+  color: var(--color-text-bright);
+  background: var(--color-bg-elevated);
+}
+
+tr:hover td {
+  background: var(--color-bg-subtle);
+}
+
+// ============================================
+// ➖ HORIZONTAL RULE
+// ============================================
+
+hr {
+  border: none;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--border-color-hover) 20%,
+    var(--border-color-hover) 80%,
+    transparent
+  );
+  margin: $space-10 0;
+}

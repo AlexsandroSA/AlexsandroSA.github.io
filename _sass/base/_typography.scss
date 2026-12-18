@@ -1,0 +1,119 @@
+@use "../abstracts" as *;
+
+// ============================================
+// 🔗 LINKS & TYPOGRAPHY
+// ============================================
+
+a {
+  color: var(--color-text-bright);
+  text-decoration-line: underline;
+  text-decoration-color: var(--color-primary);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  transition: all $transition-fast;
+
+  &:hover {
+    color: var(--color-primary);
+    text-decoration-style: wavy;
+  }
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: $font-display;
+  color: var(--color-text-bright);
+  font-weight: 600;
+  line-height: $line-height-tight;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+h1 { font-size: $font-size-4xl; margin-bottom: $space-6; }
+h2 { font-size: $font-size-3xl; margin: $space-10 0 $space-4; }
+h3 { font-size: $font-size-2xl; margin: $space-8 0 $space-3; }
+h4 { font-size: $font-size-xl; margin: $space-6 0 $space-2; }
+h5 { font-size: $font-size-lg; margin: $space-4 0 $space-2; }
+h6 { font-size: $font-size-base; margin: $space-4 0 $space-2; }
+
+p {
+  color: var(--color-text);
+  margin-bottom: $space-6;
+  text-wrap: pretty;
+  line-height: 1.8;
+  font-size: clamp(1.0625rem, calc(.5vw + 1rem), 1.25rem);
+}
+
+strong, b {
+  font-weight: 600;
+  color: var(--color-text-bright);
+}
+
+em, i {
+  font-style: italic;
+}
+
+small {
+  font-size: $font-size-sm;
+  color: var(--color-text-muted);
+}
+
+// ============================================
+// 📝 LISTS
+// ============================================
+
+ul, ol {
+  margin: $space-4 0;
+  padding-left: $space-6;
+
+  li {
+    color: var(--color-text);
+    margin-bottom: $space-2;
+
+    &::marker {
+      color: var(--color-primary);
+    }
+  }
+}
+
+ul {
+  list-style-type: disc;
+
+  ul {
+    list-style-type: circle;
+    margin: $space-2 0;
+  }
+}
+
+ol {
+  list-style-type: decimal;
+}
+
+// ============================================
+// 💬 BLOCKQUOTES
+// ============================================
+
+blockquote {
+  margin: $space-6 0;
+  padding: $space-4 $space-6;
+  border-left: 4px solid var(--color-primary);
+  background: var(--color-bg-elevated);
+  border-radius: 0 $radius-md $radius-md 0;
+  font-style: italic;
+  transition: background-color 0.3s ease;
+
+  p {
+    margin: 0;
+    color: var(--color-text);
+  }
+
+  cite {
+    display: block;
+    margin-top: $space-3;
+    font-size: $font-size-sm;
+    color: var(--color-text-muted);
+    font-style: normal;
+
+    &::before {
+      content: "— ";
+    }
+  }
+}

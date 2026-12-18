@@ -1,0 +1,64 @@
+@use "../abstracts" as *;
+
+// ============================================
+// 🏠 HOME PAGE
+// ============================================
+
+.home {
+  h1 {
+    font-size: $font-size-3xl;
+    margin-bottom: $space-2;
+
+    @media (max-width: $breakpoint-sm) {
+      font-size: $font-size-2xl;
+    }
+  }
+
+  h3 {
+    font-size: $font-size-lg;
+    font-weight: 500;
+    color: var(--color-text-muted);
+    margin-top: $space-2;
+    margin-bottom: 0;
+  }
+
+  > p {
+    font-size: $font-size-lg;
+    margin: $space-8 0;
+    color: var(--color-text);
+    line-height: $line-height-relaxed;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: $space-6 0 0;
+
+    li {
+      margin-bottom: $space-4;
+      padding: $space-4 $space-5;
+      background: var(--color-bg-elevated);
+      border: 1px solid var(--border-color);
+      border-radius: $radius-md;
+      transition: all $transition-base;
+
+      &:hover {
+        border-color: var(--color-primary);
+        transform: translateX(4px);
+        box-shadow: var(--shadow-md);
+      }
+
+      a {
+        display: block;
+        font-size: $font-size-lg;
+        font-weight: 500;
+        text-decoration: none;
+        color: var(--color-text-bright);
+
+        &:hover {
+          color: var(--color-primary);
+        }
+      }
+    }
+  }
+}
