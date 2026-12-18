@@ -4,7 +4,8 @@ description: "Um espaço para aprender e compartilhar conhecimentos sobre o mund
 date:   2017-07-20 22:41:20 -0300
 ---
 
-> Feliz aquele que transfere o que sabe e aprende o que ensina - Cora Coralina
+> Feliz aquele que transfere o que sabe e aprende o que ensina
+> <cite>Cora Coralina</cite>
 
 ## Primeiramente, que bom ter você por aqui!
 

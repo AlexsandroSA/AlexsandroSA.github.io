@@ -1,0 +1,33 @@
+{%- assign t = site.data.strings -%}
+<footer class="post-footer">
+  <div class="author-box">
+    <span class="author-box__avatar" aria-hidden="true">{{ t.author.initials }}</span>
+    <div class="author-box__body">
+      <p class="author-box__name">{{ page.author | default: site.author.name }}</p>
+      <p class="author-box__bio">{{ t.author.bio }}</p>
+      <ul class="author-box__links">
+        <li><a href="https://www.linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener">LinkedIn<span class="visually-hidden"> {{ t.a11y.new_tab }}</span></a></li>
+        <li><a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> {{ t.a11y.new_tab }}</span></a></li>
+      </ul>
+    </div>
+  </div>
+
+  {%- if page.previous or page.next -%}
+  <nav class="post-nav" aria-label="{{ t.post.nav_label }}">
+    {%- if page.previous -%}
+    <a class="post-nav__link post-nav__link--previous" href="{{ page.previous.url | relative_url }}" rel="prev">
+      <span class="post-nav__label">{{ t.post.previous }}</span>
+      <span class="post-nav__title">{{ page.previous.title | escape }}</span>
+    </a>
+    {%- endif -%}
+    {%- if page.next -%}
+    <a class="post-nav__link post-nav__link--next" href="{{ page.next.url | relative_url }}" rel="next">
+      <span class="post-nav__label">{{ t.post.next }}</span>
+      <span class="post-nav__title">{{ page.next.title | escape }}</span>
+    </a>
+    {%- endif -%}
+  </nav>
+  {%- endif -%}
+
+  <a class="post-footer__back" href="{{ '/' | relative_url }}">{{ t.post.back_to_posts }}</a>
+</footer>

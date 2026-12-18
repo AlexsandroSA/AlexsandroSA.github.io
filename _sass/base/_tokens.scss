@@ -37,6 +37,15 @@
 
   color-scheme: dark;
 
+  // ---- Syntax highlighting (see components/_syntax.scss) ----
+  --syntax-comment: var(--color-text-muted);
+  --syntax-keyword: var(--color-primary);
+  --syntax-string: #A5D6A7;
+  --syntax-number: #90CAF9;
+  --syntax-function: #CE93D8;
+  --syntax-deleted: var(--color-error);
+  --syntax-inserted: var(--color-success);
+
   // ---- Typography ----
   // Only system fonts: no web fonts are loaded.
   --font-mono: ui-monospace, "SF Mono", "Cascadia Code", "Consolas", monospace;
@@ -52,6 +61,7 @@
   --font-size-3xl: 2rem;
   --font-size-4xl: 2.5rem;
   --font-size-5xl: 3rem;
+  --font-size-prose: clamp(1.0625rem, calc(0.5vw + 1rem), 1.25rem);
 
   --line-height-tight: 1.25;
   --line-height-base: 1.6;
@@ -72,6 +82,7 @@
   // ---- Layout ----
   --max-width-content: 800px;
   --max-width-wide: 1024px;
+  --max-width-prose: 68ch;
 
   // ---- Radius ----
   --radius-sm: 4px;

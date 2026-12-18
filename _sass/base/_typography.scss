@@ -37,7 +37,6 @@ p {
   margin-bottom: var(--space-6);
   text-wrap: pretty;
   line-height: 1.8;
-  font-size: clamp(1.0625rem, calc(.5vw + 1rem), 1.25rem);
 }
 
 strong, b {

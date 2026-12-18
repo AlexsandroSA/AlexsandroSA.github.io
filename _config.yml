@@ -13,6 +13,7 @@ theme: luma-jekyll
 
 # Social networks accounts
 github_username: AlexsandroSA
+linkedin_username: alexsandrosa
 twitter_username: alexsandro_sa
 
 # Comments (https://giscus.app): fill repo_id and category_id to enable
@@ -23,7 +24,7 @@ giscus:
   category_id: ""
 
 # Analytics (GA4 measurement ID, e.g. "G-XXXXXXXXXX"); empty disables it
-google_analytics: ""
+google_analytics: "G-NJCGZSEQZ8"
 
 # Build settings
 markdown: kramdown
@@ -56,6 +57,12 @@ compress_html:
   endings: []
 
 defaults:
+  # Preview image for shared links (jekyll-seo-tag reads page.image).
+  # 1200x630 PNG; any page or post can override it with its own `image:`.
+  - scope:
+      path: ""
+    values:
+      image: /assets/img/og-default.png
   - scope:
       path: ""
       type: "posts"

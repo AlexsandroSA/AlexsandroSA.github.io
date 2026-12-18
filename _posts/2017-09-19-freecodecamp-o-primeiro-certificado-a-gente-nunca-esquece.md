@@ -4,21 +4,22 @@ description: "Um curso que ajuda você a aprender a programar, com um certificad
 date:   2017-09-18 12:41:00 -0300
 ---
 
-> A alegria que se tem em pensar e aprender faz-nos pensar e aprender ainda mais - Aristóteles
+> A alegria que se tem em pensar e aprender faz-nos pensar e aprender ainda mais
+> <cite>Aristóteles</cite>
 
 __"Como se tornar um profissional melhor?”__ essa é uma das perguntas que mais me faço e acredito que você também já se perguntou isso pelo menos uma vez, se sim... continue lendo.
 
-Sempre gostei desafios e sei da importância que eles carregam, o valor do aprendizado, a beleza de se testar e evoluir, com isso em mente fui em busca de mais desafios conseqüentemente mais conhecimento.
+Sempre gostei de desafios e sei da importância que eles carregam, o valor do aprendizado, a beleza de se testar e evoluir, com isso em mente fui em busca de mais desafios consequentemente mais conhecimento.
 
-Livros, cursos, vídeo-aulas, eventos, meetups, recentemente incluir os cursos interativos nessa lista.
+Livros, cursos, vídeo-aulas, eventos, meetups, recentemente incluí os cursos interativos nessa lista.
 
-[CodeAcademy](https://www.codecademy.com/pt), [CodeSchool](https://www.codeschool.com/), [Codewars](https://www.codewars.com/) são alguns exemplos, até que conheci o [freeCodeCamp](https://www.freecodecamp.org/) e foi assim tirei meu primeiro certificado o __Front End Development Certification__.
+[CodeAcademy](https://www.codecademy.com/pt), [CodeSchool](https://www.codeschool.com/), [Codewars](https://www.codewars.com/) são alguns exemplos, até que conheci o [freeCodeCamp](https://www.freecodecamp.org/) e foi assim que tirei meu primeiro certificado o __Front End Development Certification__.
 
 ## O que é freeCodeCamp: uma breve explicação
 
 ![freeCodeCamp](/assets/img/posts/freecodecamp.webp){: loading="lazy" width="1500" height="500"}
 
-O freecodecamp uma curso/comunidade que ajuda você a aprender a programar, e depois obter experiência, contribuir para projetos de código aberto.
+O freeCodeCamp é um curso/comunidade que ajuda você a aprender a programar, e depois obter experiência, contribuir para projetos de código aberto.
 
 O curso é todo interativo, todo prático, cada lição tem um exercício que tem que ser completado para passar para a próxima fase.
 
@@ -37,9 +38,9 @@ Independente do seu nível de conhecimento, tanto os projetos quanto os desafios
 
 ![HTML5, CSS3, Javascript, Redis, Git e muito mais](/assets/img/posts/freecodecamp-skills.webp "HTML5, CSS3, Javascript, Redis, Git e muito mais"){: loading="lazy" width="822" height="628"}
 
-Com uma didática excelente, ensino intensivo baseado na prática o processo de aprendizagem torna-se muito natural e divertido, você aprenderá desde o básico (algoritmos e lógica) até chegar num nível avançado, passando por diversas tecnologias, dentre elas: HTML, CSS, JavaScript, React.Js, Node.js, React.js, D3.js, Redis, Git etc.
+Com uma didática excelente, ensino intensivo baseado na prática o processo de aprendizagem torna-se muito natural e divertido, você aprenderá desde o básico (algoritmos e lógica) até chegar num nível avançado, passando por diversas tecnologias, dentre elas: HTML, CSS, JavaScript, React.js, Node.js, D3.js, Redis, Git etc.
 
-__Atenção__: O curso é todo em Inglês, mas não se preocupe, caso não tenha fluência no idioma os desafios/projetos são auto explicativos.
+__Atenção__: O curso é todo em Inglês, mas não se preocupe, caso não tenha fluência no idioma os desafios/projetos são autoexplicativos.
 
 Se ainda assim você não se sentir confortável, existem grupos no gitter, slack e facebook locais que podem lhe ajudar.
 
@@ -51,7 +52,7 @@ Veja a [lista de desafios do curso de Front-End Certification](https://codepen.i
 
  1. [Tribute Page](https://codepen.io/AlexsandroSA/full/ONgboE): Página de tributo homenageando uma pessoa especial
 
- 2. [Personal Portfolio Webpage](https://codepen.io/AlexsandroSA/full/qZPZEw): Seu portfólio, não se preocupe se você ainda não tem nada para mostrar ocê vai construir vários projetos ao logo do curso, 10 para ser mais preciso.
+ 2. [Personal Portfolio Webpage](https://codepen.io/AlexsandroSA/full/qZPZEw): Seu portfólio, não se preocupe se você ainda não tem nada para mostrar você vai construir vários projetos ao longo do curso, 10 para ser mais preciso.
 
  3. [Random Quote Machine](https://codepen.io/AlexsandroSA/full/BKxpKy): Gerador de citações
 
@@ -59,7 +60,7 @@ Veja a [lista de desafios do curso de Front-End Certification](https://codepen.i
 
  5. [Wikipedia Viewer](https://codepen.io/AlexsandroSA/full/MmYPay): Buscador do Wikipedia simplificado
 
- 6. [Twitchtv JSON API](https://codepen.io/AlexsandroSA/full/vmOYXB): Aplicativo que verifica quem está transmitido ao vivo no Twitch.tv
+ 6. [Twitchtv JSON API](https://codepen.io/AlexsandroSA/full/vmOYXB): Aplicativo que verifica quem está transmitindo ao vivo no Twitch.tv
 
  7. [JavaScript Calculator](https://codepen.io/AlexsandroSA/full/jmjqRW): Calculadora com Javascript
 
@@ -67,11 +68,11 @@ Veja a [lista de desafios do curso de Front-End Certification](https://codepen.i
 
  9. [Tic Tac Toe Game](https://codepen.io/AlexsandroSA/full/gRdJzV): Jogo da velha com Javascript
 
- 10. [Simon Game](https://codepen.io/AlexsandroSA/full/yogXwj): Replica do jogo Simon
+ 10. [Simon Game](https://codepen.io/AlexsandroSA/full/yogXwj): Réplica do jogo Simon
 
 ## O freeCodeCamp em números
 
-Os dados abaixo foram tirado do próprio site do freecodecamp, veja mais [aqui](https://www.freecodecamp.org/about/) (inglês)
+Os dados abaixo foram tirados do próprio site do freeCodeCamp, veja mais [aqui](https://www.freecodecamp.org/about/) (inglês)
 
 - Mais de 7.000 pessoas receberam seus primeiros trabalhos de desenvolvedor
 - Mais de 9.000 desenvolvedores experientes obtiveram melhores empregos de desenvolvedor
@@ -79,6 +80,6 @@ Os dados abaixo foram tirado do próprio site do freecodecamp, veja mais [aqui](
 - Mais de 800 certificados Front End
 - Mais de 500 certificados Front End
 
-Além de tudo isso que foi dito o freeCodeCamp é __gratuíto__. Agora vou ficando por aqui. Mas antes queria saber de você.
+Além de tudo isso que foi dito o freeCodeCamp é __gratuito__. Agora vou ficando por aqui. Mas antes queria saber de você.
 
 Já conhecia o curso? Pretende fazer? Já fez, me conte suas experiências.

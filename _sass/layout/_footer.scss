@@ -1,0 +1,53 @@
+@use "../abstracts" as *;
+
+// ============================================
+// 🦶 SITE FOOTER
+// ============================================
+
+.page-footer {
+  padding: var(--space-8) 0;
+  border-top: 1px solid var(--border-color);
+  background: var(--color-bg-elevated);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.page-footer__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+
+  @include below(sm) {
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+}
+
+.page-footer__copy {
+  margin: 0;
+  font-size: inherit;
+  color: inherit;
+}
+
+.page-footer__links {
+  display: flex;
+  gap: var(--space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    margin: 0;
+  }
+
+  a {
+    color: var(--color-text-muted);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--color-primary);
+      text-decoration: underline;
+    }
+  }
+}

@@ -36,6 +36,13 @@
   }
 }
 
+.post-description {
+  margin-bottom: var(--space-4);
+  font-size: var(--font-size-lg);
+  line-height: var(--line-height-base);
+  color: var(--color-text-muted);
+}
+
 .post-meta {
   font-size: var(--font-size-sm);
   color: var(--color-text-muted);
@@ -46,32 +53,78 @@
 
   @include below(sm) {
     gap: var(--space-2);
+    font-size: var(--font-size-xs);
   }
 }
 
+.post-meta__sep {
+  color: var(--border-color-hover);
+}
+
 .post-content {
-  font-size: var(--font-size-lg);
+  font-size: var(--font-size-prose);
   line-height: var(--line-height-relaxed);
+  max-width: var(--max-width-prose);
 
-  @include below(sm) {
-    font-size: var(--font-size-base);
-  }
-
+  // Lead paragraph (the one right after the epigraph)
   > p:first-of-type {
-    font-size: var(--font-size-xl);
-    color: var(--color-text);
-
-    @include below(sm) {
-      font-size: var(--font-size-lg);
-    }
+    font-size: 1.1em;
+    color: var(--color-text-bright);
   }
 
   > * + * {
     margin-top: var(--space-4);
   }
 
+  // Epigraph: the quote that opens the post
+  > blockquote:first-child {
+    margin: 0 0 var(--space-8);
+    padding: var(--space-2) 0 var(--space-2) var(--space-6);
+    background: none;
+    border-left: 3px solid var(--color-primary);
+    border-radius: 0;
+    font-size: 1.1em;
+
+    cite {
+      margin-top: var(--space-2);
+    }
+  }
+
   > h2, > h3, > h4 {
     margin-top: var(--space-10);
+  }
+
+  // Keep anchored headings clear of the sticky header
+  :target,
+  [id] {
+    scroll-margin-top: 5rem;
+  }
+}
+
+// "#" permalink next to headings (see _includes/anchor-headings.html)
+.heading-anchor {
+  margin-left: var(--space-2);
+  font-weight: 400;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  opacity: 0;
+  transition: opacity var(--transition-fast), color var(--transition-fast);
+
+  h2:hover &,
+  h3:hover &,
+  h4:hover &,
+  &:focus-visible {
+    opacity: 1;
+  }
+
+  &:hover {
+    color: var(--color-primary);
+    text-decoration: none;
+  }
+
+  // No hover on touch screens: keep it faintly visible
+  @media (hover: none) {
+    opacity: 0.5;
   }
 }
 
