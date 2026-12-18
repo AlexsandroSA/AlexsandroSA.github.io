@@ -1,25 +1,23 @@
-@use "../abstracts" as *;
-
 // ============================================
 // 💻 CODE
 // ============================================
 
 code {
-  font-family: $font-mono;
+  font-family: var(--font-mono);
   font-size: 0.9em;
   background: var(--color-bg-elevated);
   color: var(--color-primary);
-  padding: $space-1 $space-2;
-  border-radius: $radius-sm;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
   border: 1px solid var(--border-color);
 }
 
 pre {
-  margin: $space-6 0;
-  padding: $space-4 $space-5;
+  margin: var(--space-6) 0;
+  padding: var(--space-4) var(--space-5);
   background: var(--color-bg-code);
   border: 1px solid var(--border-color);
-  border-radius: $radius-md;
+  border-radius: var(--radius-md);
   overflow-x: auto;
 
   code {
@@ -27,8 +25,8 @@ pre {
     border: none;
     padding: 0;
     color: var(--color-text);
-    font-size: $font-size-sm;
-    line-height: $line-height-relaxed;
+    font-size: var(--font-size-sm);
+    line-height: var(--line-height-relaxed);
   }
 }
 

@@ -6,8 +6,8 @@
 
 .home__social {
   display: flex;
-  gap: $space-4;
-  margin-top: $space-8;
+  gap: var(--space-4);
+  margin-top: var(--space-8);
   flex-wrap: wrap;
 
   @include below(sm) {
@@ -18,15 +18,15 @@
 .home__social-link {
   display: inline-flex;
   align-items: center;
-  gap: $space-2;
-  padding: $space-3 $space-5;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-5);
   background: var(--color-bg-elevated);
   border: 1px solid var(--border-color);
-  border-radius: $radius-md;
+  border-radius: var(--radius-md);
   color: var(--color-text);
   text-decoration: none;
   font-weight: 500;
-  transition: color $transition-fast, border-color $transition-fast, transform $transition-fast;
+  transition: color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
 
   &:hover {
     border-color: var(--color-primary);

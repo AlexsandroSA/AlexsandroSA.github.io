@@ -6,26 +6,26 @@
 
 .home {
   h1 {
-    font-size: $font-size-3xl;
-    margin-bottom: $space-2;
+    font-size: var(--font-size-3xl);
+    margin-bottom: var(--space-2);
 
     @include below(sm) {
-      font-size: $font-size-2xl;
+      font-size: var(--font-size-2xl);
     }
   }
 
   h3 {
-    font-size: $font-size-lg;
+    font-size: var(--font-size-lg);
     font-weight: 500;
     color: var(--color-text-muted);
-    margin-top: $space-2;
+    margin-top: var(--space-2);
     margin-bottom: 0;
   }
 
   > p {
-    font-size: $font-size-lg;
-    margin: $space-8 0;
+    font-size: var(--font-size-lg);
+    margin: var(--space-8) 0;
     color: var(--color-text);
-    line-height: $line-height-relaxed;
+    line-height: var(--line-height-relaxed);
   }
 }

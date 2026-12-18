@@ -20,66 +20,66 @@
 }
 
 .post-header {
-  margin-bottom: $space-10;
-  padding-bottom: $space-6;
+  margin-bottom: var(--space-10);
+  padding-bottom: var(--space-6);
   border-bottom: 1px solid var(--border-color);
 }
 
 .post-title {
-  font-size: $font-size-4xl;
+  font-size: var(--font-size-4xl);
   font-weight: 700;
   line-height: 1.1;
-  margin-bottom: $space-4;
+  margin-bottom: var(--space-4);
 
   @include below(sm) {
-    font-size: $font-size-3xl;
+    font-size: var(--font-size-3xl);
   }
 }
 
 .post-meta {
-  font-size: $font-size-sm;
+  font-size: var(--font-size-sm);
   color: var(--color-text-muted);
   display: flex;
   align-items: center;
-  gap: $space-3;
+  gap: var(--space-3);
   flex-wrap: wrap;
 
   @include below(sm) {
-    gap: $space-2;
+    gap: var(--space-2);
   }
 }
 
 .post-content {
-  font-size: $font-size-lg;
-  line-height: $line-height-relaxed;
+  font-size: var(--font-size-lg);
+  line-height: var(--line-height-relaxed);
 
   @include below(sm) {
-    font-size: $font-size-base;
+    font-size: var(--font-size-base);
   }
 
   > p:first-of-type {
-    font-size: $font-size-xl;
+    font-size: var(--font-size-xl);
     color: var(--color-text);
 
     @include below(sm) {
-      font-size: $font-size-lg;
+      font-size: var(--font-size-lg);
     }
   }
 
   > * + * {
-    margin-top: $space-4;
+    margin-top: var(--space-4);
   }
 
   > h2, > h3, > h4 {
-    margin-top: $space-10;
+    margin-top: var(--space-10);
   }
 }
 
 .post-comments {
-  margin-top: $space-12;
+  margin-top: var(--space-12);
 
   h2 {
-    font-size: $font-size-xl;
-    margin-bottom: $space-6;
+    font-size: var(--font-size-xl);
+    margin-bottom: var(--space-6);
   }
 }

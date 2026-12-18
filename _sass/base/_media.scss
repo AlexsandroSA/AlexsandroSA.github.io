@@ -1,5 +1,3 @@
-@use "../abstracts" as *;
-
 // ============================================
 // 🖼️ IMAGES & MEDIA
 // ============================================
@@ -8,19 +6,19 @@ img {
   max-width: 100%;
   height: auto;
   display: block;
-  border-radius: $radius-md;
+  border-radius: var(--radius-md);
 }
 
 figure {
-  margin: $space-8 0;
+  margin: var(--space-8) 0;
 
   img {
     width: 100%;
   }
 
   figcaption {
-    margin-top: $space-3;
-    font-size: $font-size-sm;
+    margin-top: var(--space-3);
+    font-size: var(--font-size-sm);
     color: var(--color-text-muted);
     text-align: center;
     font-style: italic;
@@ -33,13 +31,13 @@ figure {
 
 table {
   width: 100%;
-  margin: $space-6 0;
+  margin: var(--space-6) 0;
   border-collapse: collapse;
-  font-size: $font-size-sm;
+  font-size: var(--font-size-sm);
 }
 
 th, td {
-  padding: $space-3 $space-4;
+  padding: var(--space-3) var(--space-4);
   text-align: left;
   border-bottom: 1px solid var(--border-color);
 }
@@ -68,5 +66,5 @@ hr {
     var(--border-color-hover) 80%,
     transparent
   );
-  margin: $space-10 0;
+  margin: var(--space-10) 0;
 }

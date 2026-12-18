@@ -3,11 +3,11 @@
 ---
 
 // Entry point: imports only, in cascade order.
-// Styles live in _sass/. Tokens and mixins come from _sass/abstracts,
-// which each partial loads with `@use "../abstracts" as *;`.
+// Styles live in _sass/. Design tokens are CSS custom properties in base/_tokens;
+// breakpoints and the below() mixin come from abstracts (`@use "../abstracts" as *;`).
 
-// Base: theme variables, reset, element defaults
-@use "base/theme";
+// Base: tokens, reset, element defaults
+@use "base/tokens";
 @use "base/reset";
 @use "base/typography";
 @use "base/code";
