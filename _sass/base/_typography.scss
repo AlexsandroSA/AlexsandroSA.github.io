@@ -10,7 +10,7 @@ a {
   text-decoration-color: var(--color-primary);
   text-decoration-thickness: 2px;
   text-underline-offset: 3px;
-  transition: all $transition-fast;
+  transition: color $transition-fast, text-decoration-color $transition-fast;
 
   &:hover {
     color: var(--color-primary);
@@ -98,7 +98,6 @@ blockquote {
   background: var(--color-bg-elevated);
   border-radius: 0 $radius-md $radius-md 0;
   font-style: italic;
-  transition: background-color 0.3s ease;
 
   p {
     margin: 0;

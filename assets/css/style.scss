@@ -2,21 +2,29 @@
 # Only the main Sass file needs front matter (the dashes are enough)
 ---
 
-// Entry point: only imports, in cascade order.
-// Styles live in _sass/ (abstracts → base → layout → components → pages → utilities).
+// Entry point: imports only, in cascade order.
+// Styles live in _sass/. Tokens and mixins come from _sass/abstracts,
+// which each partial loads with `@use "../abstracts" as *;`.
 
+// Base: theme variables, reset, element defaults
 @use "base/theme";
 @use "base/reset";
-@use "layout/page";
-@use "layout/header";
 @use "base/typography";
 @use "base/code";
 @use "base/media";
-@use "pages/home";
+
+// Layout: page shell
+@use "layout/page";
+@use "layout/header";
+
+// Components: reusable blocks
 @use "components/social-links";
 @use "components/post-list";
-@use "pages/not-found";
+
+// Pages: page-specific styles
+@use "pages/home";
 @use "pages/post";
-@use "layout/footer";
-@use "utilities/utilities";
-@use "utilities/effects";
+@use "pages/not-found";
+
+// Utilities: last, so they win ties
+@use "utilities/a11y";

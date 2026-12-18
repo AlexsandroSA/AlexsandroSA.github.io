@@ -18,8 +18,7 @@ html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 
-
-  @media (max-width: $breakpoint-sm) {
+  @include below(sm) {
     font-size: 15px;
   }
 }
@@ -27,24 +26,16 @@ html {
 body {
   font-family: $font-sans;
   font-size: $font-size-base;
-  font-display: swap;
   line-height: $line-height-base;
   color: var(--color-text);
   background-color: var(--color-bg);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   min-height: 100vh;
-  transition: background-color 0.3s ease, color 0.3s ease;
-
   text-rendering: optimizeLegibility;
 }
 
 ::selection {
-  background: var(--selection-bg);
-  color: var(--selection-text);
-}
-
-::-moz-selection {
   background: var(--selection-bg);
   color: var(--selection-text);
 }

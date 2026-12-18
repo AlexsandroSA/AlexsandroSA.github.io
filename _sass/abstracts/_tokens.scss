@@ -3,9 +3,10 @@
 // ============================================
 
 // Typography
-$font-mono: "JetBrains Mono", "Fira Code", "Consolas", monospace;
+// Only system fonts: no web fonts are loaded.
+$font-mono: ui-monospace, "SF Mono", "Cascadia Code", "Consolas", monospace;
 $font-sans: "Arial", system-ui, -apple-system, sans-serif;
-$font-display: "Space Grotesk", $font-sans;
+$font-display: $font-sans;
 
 $font-size-xs: 0.75rem;
 $font-size-sm: 0.875rem;
