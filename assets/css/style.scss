@@ -16,10 +16,13 @@
 // Layout: page shell
 @use "layout/page";
 @use "layout/header";
+@use "layout/footer";
 
 // Components: reusable blocks
 @use "components/social-links";
 @use "components/post-list";
+@use "components/author";
+@use "components/post-nav";
 
 // Pages: page-specific styles
 @use "pages/home";

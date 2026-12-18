@@ -1,0 +1,11 @@
+{%- assign t = site.data.strings -%}
+<footer class="page-footer">
+  <div class="wrapper page-footer__inner">
+    <p class="page-footer__copy">&copy; {{ 'now' | date: '%Y' }} {{ site.author.name }}</p>
+    <ul class="page-footer__links">
+      <li><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>
+      <li><a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> {{ t.a11y.new_tab }}</span></a></li>
+      <li><a href="https://www.linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener">LinkedIn<span class="visually-hidden"> {{ t.a11y.new_tab }}</span></a></li>
+    </ul>
+  </div>
+</footer>
