@@ -4,7 +4,8 @@ description: "Descubra como o freeCodeCamp vai além do código e ajuda você a 
 date:   2017-09-25 16:00:00 -0300
 ---
 
-> Sonhe grande, pois ter sonhos grandes dão o mesmo trabalho dos sonhos pequenos. - Jorge Paulo Lemann
+> Sonhe grande, pois ter sonhos grandes dão o mesmo trabalho dos sonhos pequenos.
+> <cite>Jorge Paulo Lemann</cite>
 
 __Você já teve um sonho?__ Sonha em ser um Front-End melhor?
 
@@ -36,7 +37,8 @@ No freecodcamp melhorar não é só possivel, melhorar é necessário.
 
 ### Habilidade técnica
 
-> __Habilidade técnica__, é relacionada com a capacidade de compreensão e domínio de uma determinada atividade - Wikipedia
+> __Habilidade técnica__, é relacionada com a capacidade de compreensão e domínio de uma determinada atividade
+> <cite>Wikipedia</cite>
 
 As habilidades técnicas básicas de um Front-End são: HTML, CSS e Javascript.
 
@@ -50,7 +52,8 @@ Eu mesmo usei [Pug](https://pugjs.org/api/getting-started.html "Site oficial do 
 
 ### Habilidade Não Técnica
 
-> __Habilidade humana__, capacidade de trabalhar como membro de um grupo com eficácia, conseguindo extrair esforços cooperativos do grupo para atingir os objetivos estabelecidos. - Wikipedia
+> __Habilidade humana__, capacidade de trabalhar como membro de um grupo com eficácia, conseguindo extrair esforços cooperativos do grupo para atingir os objetivos estabelecidos.
+> <cite>Wikipedia</cite>
 
 Essa habilidade podem ajudar e muito no crescimento da sua carreira, a final qual empresa ou equipe não gostaria de trabalhar com um profissional ético, responsavel, cordial e comunicativo.
 
@@ -84,7 +87,7 @@ Peça feedback's dos seus projetos, faça pesquisas em inglês, tire dúvidas, u
 ## 4. Networking: Nacional e Internacional
 
 > Quem caminha sozinho pode até chegar mais rápido, mas aquele que vai acompanhado, com certeza vai mais longe.
-> Clarice Lispector
+> <cite>Clarice Lispector</cite>
 
 Por ser um curso online e internacional o contato com pessoas de outra nacionalidade é inevitável, e isso é maravilhoso.
 
@@ -100,7 +103,7 @@ Aqui vão algumas dicas para tentar melhorar seu networking:
 ## 5. Certificação
 
 > Valorizam troféus, quando importante mesmo é o caminho que o vencedor fez.
-> Projota
+> <cite>Projota</cite>
 
 Por último e não mesmo importante a certificação, um certificado pode ser uma ótima maneira de impulsionar a carreira.
 

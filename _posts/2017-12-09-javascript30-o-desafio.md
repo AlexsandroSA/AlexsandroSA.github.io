@@ -4,7 +4,8 @@ description: "30 dias, 30 projetos. Sem frameworks, sem libs, sem compiladores e
 date:   2017-12-09 13:05:20 -0300
 ---
 
-> É fazendo que se aprende a fazer aquilo que se deve aprender a fazer - Aristóteles
+> É fazendo que se aprende a fazer aquilo que se deve aprender a fazer
+> <cite>Aristóteles</cite>
 
 Já pensou em elevar suas habilidades em JavaScript? Que tal se colocar à prova e revisar conceitos fundamentais da linguagem?
 

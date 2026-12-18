@@ -4,7 +4,8 @@ description: "Um curso que ajuda você a aprender a programar, com um certificad
 date:   2017-09-18 12:41:00 -0300
 ---
 
-> A alegria que se tem em pensar e aprender faz-nos pensar e aprender ainda mais - Aristóteles
+> A alegria que se tem em pensar e aprender faz-nos pensar e aprender ainda mais
+> <cite>Aristóteles</cite>
 
 __"Como se tornar um profissional melhor?”__ essa é uma das perguntas que mais me faço e acredito que você também já se perguntou isso pelo menos uma vez, se sim... continue lendo.
 

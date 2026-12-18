@@ -13,6 +13,17 @@ blog:
   recent_posts: "Posts recentes"
   no_posts: "Nenhum post encontrado."
 
+post:
+  reading_time: "min de leitura"
+  back_to_posts: "← Voltar para os posts"
+  previous: "Post anterior"
+  next: "Próximo post"
+  nav_label: "Navegação entre posts"
+
+author:
+  initials: "AS"
+  bio: "Tech Lead e Front-End Engineer. Escrevo sobre desenvolvimento web, liderança, carreira e a vida além das telas."
+
 comments:
   title: "O que você achou deste conteúdo? Conte nos comentários."
 

@@ -6,7 +6,7 @@ author: Alexsandro Silva Alves
 ---
 
 > "O mundo dá voltas"
-> — BaianaSystem
+> <cite>BaianaSystem</cite>
 
 Olá, pessoas! como estão?
 

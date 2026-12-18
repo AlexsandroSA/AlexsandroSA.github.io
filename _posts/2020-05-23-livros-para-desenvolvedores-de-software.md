@@ -4,7 +4,8 @@ description: "Código Limpo, O Poder do Hábito e Pai Rico Pai Pobre: 3 livros q
 date:  2020-05-23 21:11:10 -0300
 ---
 
-> O conhecimento é como um jardim: se não for cultivado, não pode ser colhido! - Provérbio africano
+> O conhecimento é como um jardim: se não for cultivado, não pode ser colhido!
+> <cite>Provérbio africano</cite>
 
 Sabemos que a leitura é fonte inesgotável de aprendizado, entretenimento e conhecimento.
 
