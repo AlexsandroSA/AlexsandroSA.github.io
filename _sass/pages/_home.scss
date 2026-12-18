@@ -1,0 +1,31 @@
+@use "../abstracts" as *;
+
+// ============================================
+// 🏠 HOME PAGE
+// ============================================
+
+.home {
+  h1 {
+    font-size: var(--font-size-3xl);
+    margin-bottom: var(--space-2);
+
+    @include below(sm) {
+      font-size: var(--font-size-2xl);
+    }
+  }
+
+  h3 {
+    font-size: var(--font-size-lg);
+    font-weight: 500;
+    color: var(--color-text-muted);
+    margin-top: var(--space-2);
+    margin-bottom: 0;
+  }
+
+  > p {
+    font-size: var(--font-size-lg);
+    margin: var(--space-8) 0;
+    color: var(--color-text);
+    line-height: var(--line-height-relaxed);
+  }
+}

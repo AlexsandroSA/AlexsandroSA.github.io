@@ -1,0 +1,85 @@
+@use "../abstracts" as *;
+
+// ============================================
+// 📄 POST
+// ============================================
+
+.post {
+  animation: fadeInUp 0.5s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.post-header {
+  margin-bottom: var(--space-10);
+  padding-bottom: var(--space-6);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.post-title {
+  font-size: var(--font-size-4xl);
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: var(--space-4);
+
+  @include below(sm) {
+    font-size: var(--font-size-3xl);
+  }
+}
+
+.post-meta {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+
+  @include below(sm) {
+    gap: var(--space-2);
+  }
+}
+
+.post-content {
+  font-size: var(--font-size-lg);
+  line-height: var(--line-height-relaxed);
+
+  @include below(sm) {
+    font-size: var(--font-size-base);
+  }
+
+  > p:first-of-type {
+    font-size: var(--font-size-xl);
+    color: var(--color-text);
+
+    @include below(sm) {
+      font-size: var(--font-size-lg);
+    }
+  }
+
+  > * + * {
+    margin-top: var(--space-4);
+  }
+
+  > h2, > h3, > h4 {
+    margin-top: var(--space-10);
+  }
+}
+
+.post-comments {
+  margin-top: var(--space-12);
+
+  h2 {
+    font-size: var(--font-size-xl);
+    margin-bottom: var(--space-6);
+  }
+}

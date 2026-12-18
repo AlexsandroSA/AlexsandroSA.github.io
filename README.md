@@ -79,8 +79,10 @@ Set these in `_config.yml`. Leaving a value empty turns the feature off.
 ├── _includes/       # Reusable HTML components
 ├── _layouts/        # Page templates
 ├── _posts/          # Blog posts (Markdown)
+├── _sass/           # Sass partials: abstracts (breakpoints, mixins), base (incl. CSS-var tokens), layout,
+│                    # components, pages, utilities
 ├── assets/
-│   ├── css/         # Stylesheets
+│   ├── css/         # style.scss entry point (imports only)
 │   └── img/         # Images and icons
 ├── _config.yml      # Site configuration
 └── index.md         # Homepage

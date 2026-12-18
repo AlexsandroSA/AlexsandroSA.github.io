@@ -1,0 +1,31 @@
+@use "../abstracts" as *;
+
+// ============================================
+// 📐 LAYOUT
+// ============================================
+
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.wrapper {
+  width: 100%;
+  max-width: var(--max-width-content);
+  margin: 0 auto;
+  padding: 0 var(--space-6);
+
+  @include below(sm) {
+    padding: 0 var(--space-4);
+  }
+}
+
+.page-content {
+  flex: 1;
+  padding: var(--space-8) 0 var(--space-16);
+
+  @include below(sm) {
+    padding: var(--space-6) 0 var(--space-12);
+  }
+}
