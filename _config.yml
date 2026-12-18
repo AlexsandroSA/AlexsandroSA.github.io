@@ -24,7 +24,7 @@ giscus:
   category_id: ""
 
 # Analytics (GA4 measurement ID, e.g. "G-XXXXXXXXXX"); empty disables it
-google_analytics: ""
+google_analytics: "G-NJCGZSEQZ8"
 
 # Build settings
 markdown: kramdown
