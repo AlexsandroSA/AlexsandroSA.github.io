@@ -9,6 +9,18 @@ img {
   border-radius: var(--radius-md);
 }
 
+// Caption for a markdown image: put an emphasised line right below it
+//   ![alt](/assets/img/x.webp)
+//   *Caption text*
+img + em {
+  display: block;
+  margin-top: var(--space-3);
+  font-size: var(--font-size-sm);
+  line-height: var(--line-height-base);
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
 figure {
   margin: var(--space-8) 0;
 

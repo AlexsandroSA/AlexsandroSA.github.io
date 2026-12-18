@@ -19,6 +19,7 @@ post:
   previous: "Post anterior"
   next: "Próximo post"
   nav_label: "Navegação entre posts"
+  section_link: "Link para esta seção"
 
 author:
   initials: "AS"

@@ -22,7 +22,7 @@ layout: default
   </header>
 
   <div class="post-content" itemprop="articleBody">
-    {{ content }}
+    {% include anchor-headings.html html=content %}
   </div>
 
   {% include post-footer.html %}

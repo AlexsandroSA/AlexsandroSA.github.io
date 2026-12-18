@@ -1,0 +1,67 @@
+// ============================================
+// 🖨️ PRINT
+// ============================================
+// Loaded last (see assets/css/style.scss). Re-points the color tokens to a
+// light palette and hides everything that is not the article.
+
+@media print {
+  :root {
+    --color-bg: #fff;
+    --color-bg-elevated: #fff;
+    --color-bg-subtle: #fff;
+    --color-bg-code: #f5f5f5;
+    --color-text: #000;
+    --color-text-muted: #444;
+    --color-text-bright: #000;
+    --color-primary: #000;
+    --border-color: #ccc;
+    --border-color-hover: #ccc;
+    --syntax-comment: #555;
+    --syntax-keyword: #000;
+    --syntax-string: #000;
+    --syntax-number: #000;
+    --syntax-function: #000;
+    color-scheme: light;
+  }
+
+  .page-header,
+  .page-footer,
+  .post-nav,
+  .post-footer__back,
+  .post-comments,
+  .author-box__links,
+  .heading-anchor {
+    display: none !important;
+  }
+
+  .post {
+    animation: none;
+  }
+
+  .post-content {
+    max-width: none;
+  }
+
+  // Show where external links point
+  .post-content a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.8em;
+    color: var(--color-text-muted);
+    word-break: break-all;
+  }
+
+  a {
+    text-decoration: underline;
+  }
+
+  img,
+  pre,
+  blockquote,
+  .author-box {
+    break-inside: avoid;
+  }
+
+  h2, h3, h4 {
+    break-after: avoid;
+  }
+}

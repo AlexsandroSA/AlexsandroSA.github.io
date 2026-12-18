@@ -19,14 +19,17 @@ pre {
   border: 1px solid var(--border-color);
   border-radius: var(--radius-md);
   overflow-x: auto;
+  // Size and line height live on the block, so they don't inherit the post's prose size
+  font-size: var(--font-size-sm);
+  line-height: var(--line-height-relaxed);
 
   code {
     background: none;
     border: none;
     padding: 0;
     color: var(--color-text);
-    font-size: var(--font-size-sm);
-    line-height: var(--line-height-relaxed);
+    font-size: inherit;
+    line-height: inherit;
   }
 }
 

@@ -23,6 +23,7 @@
 @use "components/post-list";
 @use "components/author";
 @use "components/post-nav";
+@use "components/syntax";
 
 // Pages: page-specific styles
 @use "pages/home";
@@ -31,3 +32,6 @@
 
 // Utilities: last, so they win ties
 @use "utilities/a11y";
+
+// Print: last, so it can override everything above
+@use "base/print";

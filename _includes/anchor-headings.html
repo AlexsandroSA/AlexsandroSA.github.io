@@ -1,0 +1,26 @@
+{%- comment -%}
+  Adds a "#" permalink to every h2-h4 that kramdown gave an id.
+  Usage: {% include anchor-headings.html html=content %}
+{%- endcomment -%}
+{%- assign out = include.html -%}
+{%- for level in (2..4) -%}
+  {%- assign open = '<h' | append: level | append: ' id="' -%}
+  {%- assign close = '</h' | append: level | append: '>' -%}
+  {%- assign parts = out | split: open -%}
+  {%- if parts.size > 1 -%}
+    {%- capture out -%}
+      {{- parts[0] -}}
+      {%- for part in parts offset: 1 -%}
+        {%- assign id = part | split: '"' | first -%}
+        {%- assign segs = part | split: close -%}
+        {{- open -}}{{- segs[0] -}}
+        <a class="heading-anchor" href="#{{ id }}" aria-label="{{ site.data.strings.post.section_link }}">#</a>
+        {{- close -}}
+        {%- for seg in segs offset: 1 -%}
+          {{- seg -}}{%- unless forloop.last -%}{{- close -}}{%- endunless -%}
+        {%- endfor -%}
+      {%- endfor -%}
+    {%- endcapture -%}
+  {%- endif -%}
+{%- endfor -%}
+{{- out -}}

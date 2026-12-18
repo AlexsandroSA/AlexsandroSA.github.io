@@ -93,6 +93,39 @@
   > h2, > h3, > h4 {
     margin-top: var(--space-10);
   }
+
+  // Keep anchored headings clear of the sticky header
+  :target,
+  [id] {
+    scroll-margin-top: 5rem;
+  }
+}
+
+// "#" permalink next to headings (see _includes/anchor-headings.html)
+.heading-anchor {
+  margin-left: var(--space-2);
+  font-weight: 400;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  opacity: 0;
+  transition: opacity var(--transition-fast), color var(--transition-fast);
+
+  h2:hover &,
+  h3:hover &,
+  h4:hover &,
+  &:focus-visible {
+    opacity: 1;
+  }
+
+  &:hover {
+    color: var(--color-primary);
+    text-decoration: none;
+  }
+
+  // No hover on touch screens: keep it faintly visible
+  @media (hover: none) {
+    opacity: 0.5;
+  }
 }
 
 .post-comments {

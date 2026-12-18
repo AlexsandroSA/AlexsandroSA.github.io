@@ -71,6 +71,21 @@ Set these in `_config.yml`. Leaving a value empty turns the feature off.
 | `google_analytics` | GA4 measurement ID (`G-XXXXXXXXXX`) |
 | `giscus.repo_id`, `giscus.category_id` | Values generated at [giscus.app](https://giscus.app) |
 
+## ✍️ Writing posts
+
+- **Epigraph:** start the post with a blockquote and mark the author with `<cite>`:
+  ```markdown
+  > Quote text
+  > <cite>Author</cite>
+  ```
+- **Image caption:** put an emphasised line right below the image:
+  ```markdown
+  ![alt text](/assets/img/posts/x.webp){: loading="lazy" width="1600" height="600"}
+  *Caption text*
+  ```
+- **Preview image:** every page uses `assets/img/og-default.png`; override with `image:` in the front matter (use PNG or JPG, 1200×630).
+- Headings (`##`–`####`) get a `#` permalink automatically; code fences are highlighted.
+
 ## 📂 Project Structure
 
 ```

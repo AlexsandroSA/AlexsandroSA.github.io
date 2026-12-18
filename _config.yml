@@ -57,6 +57,12 @@ compress_html:
   endings: []
 
 defaults:
+  # Preview image for shared links (jekyll-seo-tag reads page.image).
+  # 1200x630 PNG; any page or post can override it with its own `image:`.
+  - scope:
+      path: ""
+    values:
+      image: /assets/img/og-default.png
   - scope:
       path: ""
       type: "posts"

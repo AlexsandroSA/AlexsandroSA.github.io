@@ -1,0 +1,39 @@
+// ============================================
+// 🌈 SYNTAX HIGHLIGHTING (Rouge)
+// ============================================
+// Kramdown wraps fenced code in .highlight; colors come from the
+// --syntax-* tokens in base/_tokens.scss. Base block styling is in base/_code.scss.
+
+.highlight {
+  margin: var(--space-6) 0;
+
+  pre {
+    margin: 0;
+  }
+
+  // Comments
+  .c, .cm, .c1, .cs, .cp, .cd { color: var(--syntax-comment); font-style: italic; }
+
+  // Keywords, tags, operators-as-words
+  .k, .kc, .kd, .kn, .kp, .kr, .kt, .nt, .ow { color: var(--syntax-keyword); }
+
+  // Strings
+  .s, .sa, .sb, .sc, .dl, .sd, .s2, .se, .sh, .si, .sx, .sr, .s1, .ss { color: var(--syntax-string); }
+
+  // Numbers and constants
+  .m, .mb, .mf, .mh, .mi, .il, .mo, .mx, .no, .bp, .nb { color: var(--syntax-number); }
+
+  // Functions, classes, attributes
+  .nf, .fm, .nc, .nn, .nd, .na, .nl { color: var(--syntax-function); }
+
+  // Punctuation and operators
+  .o, .p, .pi { color: var(--color-text-muted); }
+
+  // Diffs
+  .gd { color: var(--syntax-deleted); }
+  .gi { color: var(--syntax-inserted); }
+  .gh, .gu { color: var(--color-text-bright); font-weight: 600; }
+
+  // Errors
+  .err { color: var(--color-error); }
+}
