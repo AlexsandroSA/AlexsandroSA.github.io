@@ -1,11 +1,5 @@
 <header class="page-header">
   <div class="wrapper">
-    {% assign default_paths = site.pages | map: "path" %}
-    {% assign page_paths = site.header_pages | default: default_paths %}
-    <h1>
-      <a class="page-title" href="{{ "/" | relative_url }}">
-        XS
-      </a>
-    </h1>
+    <a class="page-title" href="{{ '/' | relative_url }}" aria-label="{{ site.title }}: início">XS</a>
   </div>
 </header>

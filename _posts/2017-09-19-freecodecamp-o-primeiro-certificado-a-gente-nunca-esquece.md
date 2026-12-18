@@ -1,9 +1,7 @@
 ---
-layout: post
 title:  "freeCodeCamp: O primeiro certificado a gente nunca esquece"
 description: "Um curso que ajuda você a aprender a programar, com um certificado de \"bônus\""
 date:   2017-09-18 12:41:00 -0300
-comments: true
 ---
 
 > A alegria que se tem em pensar e aprender faz-nos pensar e aprender ainda mais - Aristóteles
@@ -18,7 +16,7 @@ Livros, cursos, vídeo-aulas, eventos, meetups, recentemente incluir os cursos i
 
 ## O que é freeCodeCamp: uma breve explicação
 
-![freeCodeCamp](/assets/img/posts/freecodecamp.png)
+![freeCodeCamp](/assets/img/posts/freecodecamp.webp){: loading="lazy" width="1500" height="500"}
 
 O freecodecamp uma curso/comunidade que ajuda você a aprender a programar, e depois obter experiência, contribuir para projetos de código aberto.
 
@@ -37,7 +35,7 @@ Independente do seu nível de conhecimento, tanto os projetos quanto os desafios
 
 ## O que você vai aprender
 
-![HTML5, CSS3, Javascript, Redis, Git e muito mais](/assets/img/posts/freecodecamp-skills.jpg "HTML5, CSS3, Javascript, Redis, Git e muito mais")
+![HTML5, CSS3, Javascript, Redis, Git e muito mais](/assets/img/posts/freecodecamp-skills.webp "HTML5, CSS3, Javascript, Redis, Git e muito mais"){: loading="lazy" width="822" height="628"}
 
 Com uma didática excelente, ensino intensivo baseado na prática o processo de aprendizagem torna-se muito natural e divertido, você aprenderá desde o básico (algoritmos e lógica) até chegar num nível avançado, passando por diversas tecnologias, dentre elas: HTML, CSS, JavaScript, React.Js, Node.js, React.js, D3.js, Redis, Git etc.
 
