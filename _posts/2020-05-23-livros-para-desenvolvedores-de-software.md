@@ -11,7 +11,7 @@ Sabemos que a leitura é fonte inesgotável de aprendizado, entretenimento e con
 
 Hoje, dia 23 de abril, é comemorado o dia mundial do livro e inspirado no post [“Livros sobre refúgio para ler durante o afastamento social”](https://nacoesunidas.org/livros-sobre-refugio-para-ler-durante-o-afastamento-social/), da ONU Brasil, resolvi fazer minha lista.
 
-Deixo aqui 3 livros que me ajudaram a desenvolver tanto soft skills(competências relacionadas a personalidade e comportamento) quanto Hard Skills(competências técnicas). 
+Deixo aqui 3 livros que me ajudaram a desenvolver tanto soft skills (competências relacionadas a personalidade e comportamento) quanto Hard Skills (competências técnicas). 
 
 Com certeza algum deles vai te trazer novas inspirações como foi comigo =)
 
@@ -21,7 +21,7 @@ Escrito por __Robert Martin__, popularmente conhecido como “tio Bob”, um r
 
 Este livro, na minha humilde opinião, é essencial para qualquer desenvolvedor frontend, backend, engenheiro de software, gerente de projeto, líder de equipes ou analistas de sistemas que deseja construir projetos ou códigos melhores.
 
-Esse livro mudou muito a forma como eu programo. Se me recordo bem, o li por volta de 2013, poucos anos depois de começar a trabalhar com desenvolvimento e mudou - e muito! - a forma com exergo e crio software. Ele nos apresenta  como:
+Esse livro mudou muito a forma como eu programo. Se me recordo bem, o li por volta de 2013, poucos anos depois de começar a trabalhar com desenvolvimento e mudou - e muito! - a forma como enxergo e crio software. Ele nos apresenta:
 
 - Como distinguir um código bom de um ruim
 - Como escrever códigos bons e como transformar um ruim em um bom
@@ -37,7 +37,7 @@ Lembro de ler esse livro pelo menos duas vezes, de tão fluida que a leitura é.
 
 ## 3. Pai Rico Pai Pobre
 
-Escrito por __Robert T. Kyiosaki__ e __Sharon Lechter__ este livro foi o primeiro best-seller dos autores, dando origem a uma série enorme de outros sucessos.
+Escrito por __Robert T. Kiyosaki__ e __Sharon Lechter__ este livro foi o primeiro best-seller dos autores, dando origem a uma série enorme de outros sucessos.
 
 O livro tem um conceito muito simples: com maior inteligência financeira muitos problemas comuns da vida cotidiana podem ser resolvidos.
 
